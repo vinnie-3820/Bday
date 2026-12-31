@@ -1,0 +1,2160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, My Favourite Person ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-blush: #fff6f8;
+        --bg-cream: #fffaf4;
+        --bg-lavender: #f7f3ff;
+        --card-white: rgba(255, 255, 255, 0.9);
+        --ink-dark: #372834;
+        --ink-muted: #705868;
+        --rose-accent: #e65c82;
+        --rose-deep: #be3b62;
+        --gold-warm: #d4a157;
+        --lavender-accent: #9d7fe0;
+        --shadow-soft: 0 18px 45px rgba(154, 96, 122, 0.12);
+        --shadow-card: 0 12px 30px rgba(74, 48, 66, 0.09);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+      @media (max-width: 520px) {
+        .Untoldcoding1 {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 0.85rem;
+        }
+
+        .Untoldcoding2 {
+          padding: 0.55rem 0.55rem 0.85rem;
+        }
+
+        .Untoldcoding3 {
+          font-size: 1.05rem;
+        }
+      }
+      body {
+        font-family: "Quicksand", sans-serif;
+        color: var(--ink-dark);
+        background: linear-gradient(
+          160deg,
+          var(--bg-blush) 0%,
+          var(--bg-cream) 48%,
+          var(--bg-lavender) 100%
+        );
+        min-height: 100vh;
+        overflow-x: hidden;
+        position: relative;
+        line-height: 1.65;
+      }
+
+      #Untoldcoding4 {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      .Untoldcoding5 {
+        font-family: "Cormorant Garamond", serif;
+      }
+
+      .Untoldcoding6 {
+        font-family: "Caveat", cursive;
+      }
+
+      #Untoldcoding7 {
+        position: fixed;
+        width: 220px;
+        height: 220px;
+        bottom: 12px;
+        left: -300px;
+        opacity: 0.02;
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      #Untoldcoding8 {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        background: radial-gradient(
+          circle at 50% 42%,
+          #3a2038 0%,
+          #201122 65%,
+          #120914 100%
+        );
+        color: #fff6fa;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 2rem;
+        transition:
+          opacity 0.9s ease,
+          transform 0.9s ease,
+          visibility 0.9s ease;
+      }
+
+      #Untoldcoding8.Untoldcoding9 {
+        opacity: 0;
+        transform: scale(1.04);
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      .Untoldcoding10 {
+        position: relative;
+        width: 126px;
+        height: 126px;
+        margin-bottom: 1.6rem;
+        display: grid;
+        place-items: center;
+        cursor: pointer;
+      }
+
+      .Untoldcoding11 {
+        position: absolute;
+        inset: 0;
+        border-radius: 50%;
+        border: 1.5px solid rgba(255, 198, 220, 0.38);
+        animation: pulseRing 2.8s infinite ease-out;
+      }
+
+      .Untoldcoding11:nth-child(2) {
+        animation-delay: 1.1s;
+      }
+
+      @keyframes pulseRing {
+        0% {
+          transform: scale(0.85);
+          opacity: 0.9;
+        }
+        100% {
+          transform: scale(1.55);
+          opacity: 0;
+        }
+      }
+
+      .Untoldcoding12 {
+        width: 92px;
+        height: 92px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle at 32% 30%,
+          #ffd5e5,
+          #e65c82 65%,
+          #8f284c 100%
+        );
+        box-shadow:
+          0 0 38px rgba(230, 92, 130, 0.65),
+          inset 0 0 18px rgba(255, 255, 255, 0.6);
+        display: grid;
+        place-items: center;
+        font-size: 2.2rem;
+        animation: heartbeat 2s infinite ease-in-out;
+      }
+
+      @keyframes heartbeat {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        16% {
+          transform: scale(1.09);
+        }
+        32% {
+          transform: scale(0.98);
+        }
+        48% {
+          transform: scale(1.06);
+        }
+      }
+
+      .Untoldcoding13 {
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        font-size: 0.76rem;
+        color: #f7c2d6;
+        margin-bottom: 0.65rem;
+      }
+
+      .Untoldcoding14 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(2rem, 5.5vw, 3.3rem);
+        font-weight: 600;
+        line-height: 1.18;
+        max-width: 640px;
+        margin-bottom: 0.85rem;
+      }
+
+      .Untoldcoding15 {
+        color: #e6d6e2;
+        max-width: 490px;
+        font-size: 0.96rem;
+        margin-bottom: 1.9rem;
+      }
+
+      .Untoldcoding16 {
+        background: linear-gradient(
+          135deg,
+          #ff7aa0 0%,
+          #e65c82 55%,
+          #cc416a 100%
+        );
+        color: #fff;
+        border: none;
+        padding: 0.92rem 2.15rem;
+        border-radius: 999px;
+        font-family: "Quicksand", sans-serif;
+        font-weight: 700;
+        font-size: 0.98rem;
+        cursor: pointer;
+        box-shadow: 0 12px 30px rgba(230, 92, 130, 0.4);
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+      }
+
+      .Untoldcoding16:hover {
+        transform: translateY(-2px) scale(1.02);
+      }
+
+      .Untoldcoding17 {
+        position: fixed;
+        bottom: 16px;
+        right: 16px;
+        z-index: 900;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(14px);
+        border: 1px solid rgba(230, 92, 130, 0.25);
+        border-radius: 999px;
+        padding: 0.45rem 0.9rem 0.45rem 0.5rem;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        box-shadow: 0 10px 28px rgba(72, 34, 54, 0.16);
+        max-width: calc(100vw - 32px);
+      }
+
+      .Untoldcoding18 {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        border-radius: 50%;
+        background: conic-gradient(
+          from 0deg,
+          #271b24,
+          #4b3144,
+          #1e131b,
+          #53364b,
+          #271b24
+        );
+        display: grid;
+        place-items: center;
+        cursor: pointer;
+      }
+
+      .Untoldcoding18.Untoldcoding19 {
+        animation: spinDisc 5s linear infinite;
+      }
+
+      @keyframes spinDisc {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      .Untoldcoding20 {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: #ff85a7;
+        border: 2px solid #fff;
+      }
+
+      .Untoldcoding21 {
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        max-width: 185px;
+      }
+
+      .Untoldcoding22 {
+        font-size: 0.77rem;
+        font-weight: 700;
+        color: var(--ink-dark);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .Untoldcoding23 {
+        font-size: 0.67rem;
+        color: var(--rose-deep);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .Untoldcoding24 {
+        background: #fff0f4;
+        border: 1px solid rgba(230, 92, 130, 0.28);
+        color: var(--rose-deep);
+        width: 29px;
+        height: 29px;
+        min-width: 29px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        cursor: pointer;
+        font-size: 0.8rem;
+        font-weight: 700;
+      }
+
+      main {
+        position: relative;
+        z-index: 2;
+        max-width: 1060px;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 7rem;
+      }
+
+      section {
+        margin-bottom: 5.2rem;
+        opacity: 0;
+        transform: translateY(22px);
+        transition:
+          opacity 0.8s ease,
+          transform 0.8s ease;
+      }
+
+      section.Untoldcoding25 {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .Untoldcoding26 {
+        text-align: center;
+        max-width: 680px;
+        margin: 0 auto 2.3rem;
+      }
+
+      .Untoldcoding27 {
+        display: inline-block;
+        background: rgba(230, 92, 130, 0.11);
+        color: var(--rose-deep);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        padding: 0.35rem 1rem;
+        border-radius: 999px;
+        margin-bottom: 0.65rem;
+      }
+
+      .Untoldcoding28 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(1.95rem, 4.4vw, 2.9rem);
+        font-weight: 700;
+        color: var(--ink-dark);
+        line-height: 1.18;
+        margin-bottom: 0.55rem;
+      }
+
+      .Untoldcoding29 {
+        color: var(--ink-muted);
+        font-size: 0.97rem;
+      }
+
+      .Untoldcoding30 {
+        background: linear-gradient(
+          145deg,
+          rgba(255, 255, 255, 0.92),
+          rgba(255, 241, 246, 0.88)
+        );
+        border: 1px solid rgba(255, 255, 255, 0.95);
+        border-radius: 32px;
+        padding: clamp(2rem, 5vw, 3.5rem) clamp(1.4rem, 4vw, 3rem);
+        text-align: center;
+        box-shadow: var(--shadow-soft);
+      }
+
+      .Untoldcoding31 {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: #fff;
+        border: 1px solid rgba(212, 161, 87, 0.38);
+        color: #8a5e24;
+        padding: 0.45rem 1.15rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 1.15rem;
+      }
+
+      .Untoldcoding32 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(2.3rem, 5.8vw, 3.95rem);
+        line-height: 1.12;
+        color: var(--ink-dark);
+        margin-bottom: 1rem;
+      }
+
+      .Untoldcoding32 span {
+        color: var(--rose-accent);
+        font-style: italic;
+      }
+
+      .Untoldcoding33 {
+        max-width: 650px;
+        margin: 0 auto 1.5rem;
+        font-size: 1.03rem;
+        color: var(--ink-muted);
+      }
+
+      .Untoldcoding34 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.65rem;
+      }
+
+      .Untoldcoding35 {
+        background: #fff;
+        border: 1px solid rgba(230, 92, 130, 0.2);
+        padding: 0.45rem 1rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--ink-dark);
+      }
+
+      .Untoldcoding36 {
+        position: relative;
+        max-width: 780px;
+        margin: 0 auto;
+        padding-left: 2.1rem;
+      }
+
+      .Untoldcoding36::before {
+        content: "";
+        position: absolute;
+        left: 11px;
+        top: 8px;
+        bottom: 8px;
+        width: 3px;
+        border-radius: 3px;
+        background: linear-gradient(180deg, #ff9ab8, #d4a157, #9d7fe0, #e65c82);
+      }
+
+      .Untoldcoding37 {
+        position: relative;
+        background: var(--card-white);
+        border: 1px solid rgba(255, 255, 255, 0.95);
+        border-radius: 22px;
+        padding: 1.3rem 1.5rem;
+        margin-bottom: 1.3rem;
+        box-shadow: var(--shadow-card);
+      }
+
+      .Untoldcoding38 {
+        position: absolute;
+        left: -2.1rem;
+        top: 1.4rem;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: #fff;
+        border: 3px solid var(--rose-accent);
+        display: grid;
+        place-items: center;
+        font-size: 0.72rem;
+      }
+
+      .Untoldcoding37.Untoldcoding39 {
+        background: linear-gradient(135deg, #fff8f0 0%, #fff0f5 100%);
+        border: 1.5px solid rgba(212, 161, 87, 0.45);
+      }
+
+      .Untoldcoding40 {
+        display: inline-block;
+        font-size: 0.77rem;
+        font-weight: 700;
+        color: var(--rose-deep);
+        background: rgba(230, 92, 130, 0.1);
+        padding: 0.2rem 0.75rem;
+        border-radius: 999px;
+        margin-bottom: 0.45rem;
+      }
+
+      .Untoldcoding41 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin-bottom: 0.28rem;
+        color: var(--ink-dark);
+      }
+
+      .Untoldcoding42 {
+        font-size: 0.95rem;
+        color: var(--ink-muted);
+      }
+
+      .Untoldcoding43 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+      }
+
+      .Untoldcoding44 {
+        width: min(92vw, 410px);
+        height: 255px;
+        position: relative;
+        margin: 0 auto;
+        cursor: pointer;
+        user-select: none;
+      }
+
+      .Untoldcoding45 {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(145deg, #eed0be, #dfb8a2);
+        border-radius: 20px;
+        box-shadow: 0 20px 45px rgba(133, 83, 66, 0.16);
+        overflow: hidden;
+      }
+
+      .Untoldcoding46 {
+        position: absolute;
+        left: 9%;
+        right: 9%;
+        bottom: 18px;
+        height: 62%;
+        background: #fffdf9;
+        border-radius: 14px;
+        padding: 0.75rem 1rem;
+        text-align: center;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        transition:
+          transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+          opacity 0.35s ease;
+        z-index: 2;
+        opacity: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 0.15rem;
+      }
+
+      .Untoldcoding44.Untoldcoding47 .Untoldcoding46 {
+        opacity: 1;
+        transform: translateY(-44px);
+      }
+
+      .Untoldcoding48 {
+        position: absolute;
+        inset: 0;
+        z-index: 3;
+        pointer-events: none;
+        border-radius: 20px;
+        overflow: hidden;
+      }
+
+      .Untoldcoding48::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(135deg, #fae5d8 50%, transparent 50.5%),
+          linear-gradient(225deg, #f2d3c2 50%, transparent 50.5%);
+        background-position: bottom;
+        background-size: 100% 100%;
+      }
+
+      .Untoldcoding48::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, #f5dacb 0%, #eac3ae 100%);
+        clip-path: polygon(0 100%, 50% 47%, 100% 100%);
+      }
+
+      .Untoldcoding49 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 54%;
+        background: linear-gradient(180deg, #efd2c1, #dfb9a3);
+        clip-path: polygon(0 0, 100% 0, 50% 100%);
+        transform-origin: top center;
+        transition:
+          transform 0.6s ease,
+          z-index 0.6s ease;
+        z-index: 4;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+      }
+
+      .Untoldcoding44.Untoldcoding47 .Untoldcoding49 {
+        transform: rotateX(180deg);
+        z-index: 1;
+      }
+
+      .Untoldcoding50 {
+        position: absolute;
+        top: 52%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 5;
+        width: 62px;
+        height: 62px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle at 32% 30%,
+          #e95379,
+          #b22449 72%,
+          #7d1431 100%
+        );
+        color: #fff;
+        display: grid;
+        place-items: center;
+        font-size: 1.5rem;
+        box-shadow:
+          0 8px 20px rgba(152, 27, 62, 0.38),
+          inset 0 2px 5px rgba(255, 255, 255, 0.4);
+        transition:
+          transform 0.35s ease,
+          opacity 0.35s ease;
+      }
+
+      .Untoldcoding44:hover .Untoldcoding50 {
+        transform: translate(-50%, -50%) scale(1.07);
+      }
+
+      .Untoldcoding44.Untoldcoding47 .Untoldcoding50 {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .Untoldcoding51 {
+        margin-top: 0.9rem;
+        font-size: 0.88rem;
+        color: var(--rose-deep);
+        font-weight: 600;
+      }
+
+      .Untoldcoding52 {
+        width: min(92vw, 660px);
+        margin: 1.5rem auto 0;
+        background: linear-gradient(180deg, #fffdf8 0%, #fff8ee 100%);
+        border: 1px solid rgba(212, 161, 87, 0.35);
+        border-radius: 26px;
+        padding: clamp(1.6rem, 4.5vw, 3rem);
+        box-shadow: 0 22px 55px rgba(108, 70, 56, 0.14);
+        display: none;
+        text-align: left;
+      }
+
+      .Untoldcoding52.Untoldcoding53 {
+        display: block;
+        animation: unfoldPaper 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+
+      @keyframes unfoldPaper {
+        from {
+          opacity: 0;
+          transform: translateY(-16px) scale(0.97);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      .Untoldcoding54 {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.6rem;
+        padding-bottom: 1rem;
+        margin-bottom: 1.35rem;
+        border-bottom: 1px dashed rgba(212, 161, 87, 0.42);
+        font-size: 0.82rem;
+        color: #8c6a43;
+      }
+
+      .Untoldcoding55 {
+        display: flex;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+      }
+
+      .Untoldcoding56 {
+        background: #fff2f6;
+        border: 1px solid rgba(230, 92, 130, 0.28);
+        color: var(--rose-deep);
+        padding: 0.32rem 0.85rem;
+        border-radius: 999px;
+        font-family: "Quicksand", sans-serif;
+        font-size: 0.78rem;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .Untoldcoding57 {
+        font-family: "Cormorant Garamond", serif;
+        font-style: italic;
+        font-size: clamp(1.65rem, 3.8vw, 2.2rem);
+        font-weight: 700;
+        color: var(--rose-deep);
+        margin-bottom: 1.05rem;
+      }
+
+      .Untoldcoding58 {
+        font-family: "Caveat", cursive;
+        font-size: clamp(1.38rem, 3vw, 1.62rem);
+        line-height: 1.55;
+        color: #3a2a35;
+        margin-bottom: 1.1rem;
+        opacity: 0;
+        transform: translateY(8px);
+        transition:
+          opacity 0.55s ease,
+          transform 0.55s ease;
+      }
+
+      .Untoldcoding58.Untoldcoding59 {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .Untoldcoding60 {
+        margin-top: 1.4rem;
+        padding-top: 1rem;
+        border-top: 1px dashed rgba(212, 161, 87, 0.35);
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--ink-dark);
+      }
+
+      .Untoldcoding61 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .Untoldcoding62 {
+        background: #fff;
+        border-radius: 26px;
+        padding: 1rem;
+        box-shadow: var(--shadow-card);
+        border: 1px solid rgba(255, 255, 255, 0.95);
+        text-align: center;
+      }
+
+      .Untoldcoding63 {
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--rose-deep);
+        margin-bottom: 0.65rem;
+      }
+
+      .Untoldcoding64 {
+        position: relative;
+        width: 100%;
+        height: 235px;
+        border-radius: 18px;
+        overflow: hidden;
+        background: linear-gradient(145deg, #fff5f8 0%, #fffaf0 100%);
+        border: 1.5px dashed rgba(230, 92, 130, 0.34);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 1.2rem;
+      }
+
+      .Untoldcoding65 {
+        font-size: 2.3rem;
+        margin-bottom: 0.45rem;
+      }
+
+      .Untoldcoding66 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.45rem;
+        font-weight: 700;
+        color: var(--ink-dark);
+        margin-bottom: 0.35rem;
+        line-height: 1.2;
+      }
+
+      .Untoldcoding67 {
+        font-size: 0.86rem;
+        color: var(--ink-muted);
+        line-height: 1.45;
+      }
+
+      .Untoldcoding68 {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        cursor: grab;
+        touch-action: none;
+        transition: opacity 0.55s ease;
+      }
+
+      .Untoldcoding68.Untoldcoding69 {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .Untoldcoding70 {
+        margin-top: 0.75rem;
+        font-size: 0.82rem;
+        font-weight: 700;
+        color: var(--ink-muted);
+        min-height: 1.3em;
+      }
+
+      .Untoldcoding70.Untoldcoding71 {
+        color: #1f8a5b;
+      }
+
+      .Untoldcoding72 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.6rem;
+        margin-bottom: 1.8rem;
+      }
+
+      .Untoldcoding73 {
+        background: #fff;
+        border: 1px solid rgba(230, 92, 130, 0.24);
+        color: var(--ink-dark);
+        padding: 0.45rem 1.1rem;
+        border-radius: 999px;
+        font-family: "Quicksand", sans-serif;
+        font-weight: 700;
+        font-size: 0.84rem;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+
+      .Untoldcoding73.Untoldcoding74,
+      .Untoldcoding73:hover {
+        background: var(--rose-accent);
+        color: #fff;
+        border-color: var(--rose-accent);
+      }
+
+      .Untoldcoding1 {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .Untoldcoding2 {
+        background: #fff;
+        padding: 0.85rem 0.85rem 1.25rem;
+        border-radius: 14px;
+        box-shadow: 0 12px 28px rgba(72, 42, 62, 0.1);
+        transform: rotate(var(--tilt, 0deg));
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+        cursor: pointer;
+        position: relative;
+      }
+
+      .Untoldcoding2:hover {
+        transform: rotate(0deg) translateY(-6px) scale(1.02);
+        box-shadow: 0 18px 38px rgba(72, 42, 62, 0.16);
+        z-index: 4;
+      }
+
+      .Untoldcoding75 {
+        position: absolute;
+        top: -9px;
+        left: 50%;
+        transform: translateX(-50%) rotate(-2deg);
+        width: 68px;
+        height: 18px;
+        background: rgba(255, 182, 206, 0.65);
+        border-radius: 3px;
+      }
+
+      .Untoldcoding76 {
+        width: 100%;
+        aspect-ratio: 4 / 4.4;
+        border-radius: 8px;
+        overflow: hidden;
+        background: linear-gradient(135deg, #ffe9f0, #f3ebff);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .Untoldcoding76 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .Untoldcoding77 {
+        text-align: center;
+        padding: 1rem;
+        color: var(--ink-muted);
+      }
+
+      .Untoldcoding77 span {
+        font-size: 2.1rem;
+        display: block;
+        margin-bottom: 0.35rem;
+      }
+
+      .Untoldcoding77 small {
+        font-size: 0.74rem;
+        font-weight: 600;
+        display: block;
+      }
+
+      .Untoldcoding3 {
+        margin-top: 0.8rem;
+        font-family: "Caveat", cursive;
+        font-size: 1.28rem;
+        font-weight: 600;
+        color: var(--ink-dark);
+        text-align: center;
+        line-height: 1.25;
+      }
+
+      .Untoldcoding78 {
+        text-align: center;
+        font-size: 0.72rem;
+        color: var(--ink-muted);
+        margin-top: 0.2rem;
+      }
+
+      .Untoldcoding79 {
+        background: linear-gradient(
+          155deg,
+          #ffeef4 0%,
+          #f6efff 52%,
+          #fff6e8 100%
+        );
+        border: 1.5px solid rgba(255, 255, 255, 0.95);
+        color: var(--ink-dark);
+        border-radius: 32px;
+        padding: clamp(2rem, 5vw, 3.2rem) clamp(1.3rem, 4vw, 2.5rem);
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        box-shadow: var(--shadow-soft);
+      }
+
+      .Untoldcoding80 {
+        position: relative;
+        height: 270px;
+        margin: 1.4rem auto;
+        border-radius: 24px;
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.62) 0%,
+          rgba(255, 232, 240, 0.78) 100%
+        );
+        border: 1.5px dashed rgba(230, 92, 130, 0.28);
+        overflow: hidden;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        padding: 1.15rem;
+      }
+
+      .Untoldcoding81 {
+        position: absolute;
+        bottom: -55px;
+        width: 44px;
+        height: 54px;
+        border-radius: 15px 15px 9px 9px;
+        background: radial-gradient(
+          circle at 45% 40%,
+          #fffdf2,
+          #ffd08a 65%,
+          #ff9ab8 100%
+        );
+        box-shadow: 0 8px 22px rgba(230, 92, 130, 0.28);
+        border: 1px solid rgba(255, 255, 255, 0.85);
+        display: grid;
+        place-items: center;
+        font-size: 0.82rem;
+        color: #6b2944;
+        font-weight: 700;
+        animation: floatLantern 7.2s ease-in forwards;
+        pointer-events: none;
+      }
+
+      @keyframes floatLantern {
+        0% {
+          transform: translateY(0) scale(0.85) rotate(-3deg);
+          opacity: 0;
+        }
+        12% {
+          opacity: 1;
+        }
+        50% {
+          transform: translateY(-155px) scale(1) rotate(3deg);
+        }
+        100% {
+          transform: translateY(-330px) scale(0.75) rotate(-2deg);
+          opacity: 0;
+        }
+      }
+
+      .Untoldcoding82 {
+        position: relative;
+        z-index: 3;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(230, 92, 130, 0.22);
+        border-radius: 20px;
+        padding: 1rem 1.3rem;
+        max-width: 540px;
+        width: 100%;
+        box-shadow: 0 10px 24px rgba(154, 96, 122, 0.1);
+      }
+
+      .Untoldcoding83 {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.13em;
+        color: var(--rose-deep);
+        font-weight: 700;
+        margin-bottom: 0.3rem;
+      }
+
+      .Untoldcoding84 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(1.22rem, 3vw, 1.48rem);
+        color: var(--ink-dark);
+        line-height: 1.38;
+      }
+
+      .Untoldcoding85 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem;
+      }
+
+      .Untoldcoding86 {
+        background: linear-gradient(135deg, #ff7aa0 0%, #e65c82 100%);
+        color: #fff;
+        border: none;
+        padding: 0.9rem 1.85rem;
+        border-radius: 999px;
+        font-family: "Quicksand", sans-serif;
+        font-weight: 700;
+        font-size: 0.95rem;
+        cursor: pointer;
+        box-shadow: 0 10px 24px rgba(230, 92, 130, 0.32);
+        transition: transform 0.2s ease;
+      }
+
+      .Untoldcoding86:hover {
+        transform: translateY(-2px);
+      }
+
+      .Untoldcoding87 {
+        background: #fff;
+        color: var(--ink-muted);
+        border: 1px solid rgba(230, 92, 130, 0.25);
+        padding: 0.9rem 1.35rem;
+        border-radius: 999px;
+        font-family: "Quicksand", sans-serif;
+        font-weight: 600;
+        font-size: 0.88rem;
+        cursor: pointer;
+      }
+
+      .Untoldcoding88 {
+        position: fixed;
+        inset: 0;
+        z-index: 1200;
+        background: rgba(22, 12, 24, 0.86);
+        backdrop-filter: blur(8px);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 1.2rem;
+      }
+
+      .Untoldcoding88.Untoldcoding47 {
+        display: flex;
+      }
+
+      .Untoldcoding89 {
+        background: #fff;
+        border-radius: 22px;
+        max-width: 460px;
+        width: 100%;
+        padding: 1.2rem;
+        text-align: center;
+        position: relative;
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      }
+
+      .Untoldcoding90 {
+        width: 100%;
+        aspect-ratio: 4 / 4.3;
+        border-radius: 14px;
+        overflow: hidden;
+        background: linear-gradient(135deg, #ffe9f0, #f3ebff);
+        display: grid;
+        place-items: center;
+        margin-bottom: 1rem;
+      }
+
+      .Untoldcoding90 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .Untoldcoding91 {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        border: none;
+        background: rgba(255, 255, 255, 0.9);
+        font-size: 1.1rem;
+        cursor: pointer;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+      }
+
+      footer {
+        text-align: center;
+        color: var(--ink-muted);
+        font-size: 0.86rem;
+        padding-bottom: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="Untoldcoding4"></canvas>
+    <div id="Untoldcoding7"></div>
+    <audio id="Untoldcoding92" loop preload="auto"></audio>
+
+    <div id="Untoldcoding8">
+      <div class="Untoldcoding10" onclick="enterUniverse()">
+        <div class="Untoldcoding11"></div>
+        <div class="Untoldcoding11"></div>
+        <div class="Untoldcoding12">✨</div>
+      </div>
+      <p class="Untoldcoding13">A Little Universe Made Just For You</p>
+      <h1 class="Untoldcoding14">
+        Happy Birthday, <span id="Untoldcoding93">My Favourite Person</span>
+      </h1>
+      <p class="Untoldcoding15">
+        "Qaabil-e-Tareef Hai Tu, Apsaron Jaisi Ho Hubahu..."<br />
+        Tap below to open your birthday keepsake and start the song.
+      </p>
+      <button class="Untoldcoding16" onclick="enterUniverse()">
+        <span>Open Your Birthday Surprise</span> <span>💌</span>
+      </button>
+    </div>
+
+    <div class="Untoldcoding17">
+      <div
+        class="Untoldcoding18"
+        id="Untoldcoding94"
+        onclick="toggleAudio()"
+        title="Play / Pause Music"
+      >
+        <div class="Untoldcoding20"></div>
+      </div>
+      <div class="Untoldcoding21">
+        <div class="Untoldcoding22" id="Untoldcoding95">
+          Qaabil-e-Tareef Hai Tu
+        </div>
+        <div class="Untoldcoding23" id="Untoldcoding96">
+          Starts at 0:15 • Tap to play
+        </div>
+      </div>
+      <button
+        class="Untoldcoding24"
+        onclick="toggleAudio()"
+        id="Untoldcoding97"
+        aria-label="Play or Pause"
+      >
+        ▶
+      </button>
+    </div>
+
+    <main>
+
+      <section class="Untoldcoding25">
+        <div class="Untoldcoding30">
+          <div class="Untoldcoding31">
+            <span>🎶</span>
+            <span>"Qaabil-e-tareef hai tu, apsaron jaisi ho hubahu..."</span>
+          </div>
+          <h1 class="Untoldcoding32">
+            Happy Birthday, <span id="Untoldcoding98">My Shining Star</span> ✨
+          </h1>
+          <p class="Untoldcoding33">
+            To the one person who effortlessly brightens my entire day. Your
+            smile has a magic of its own, and today this little surprise is
+            made only to celebrate you.
+          </p>
+          <div class="Untoldcoding34">
+            <span class="Untoldcoding35">🌸 My Favourite Person</span>
+            <span class="Untoldcoding35">✨ Apsaron Jaisi Ho Hubahu</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="Untoldcoding26">
+          <span class="Untoldcoding27">Chapter 01 • A Sweet Little Story</span>
+          <h2 class="Untoldcoding28">A Story Full Of Smiles</h2>
+          <p class="Untoldcoding29">
+            Some moments are small, but they stay in the heart forever.
+          </p>
+        </div>
+
+        <div class="Untoldcoding36">
+          <div class="Untoldcoding37">
+            <div class="Untoldcoding38">💬</div>
+            <span class="Untoldcoding40">The First Hello</span>
+            <h3 class="Untoldcoding41">A Simple Beginning</h3>
+            <p class="Untoldcoding42">
+              Every beautiful story starts with a small hello, a sweet smile,
+              and a moment that quietly changes everything.
+            </p>
+          </div>
+
+          <div class="Untoldcoding37">
+            <div class="Untoldcoding38">🌸</div>
+            <span class="Untoldcoding40">Little Moments</span>
+            <h3 class="Untoldcoding41">Smiles In Between</h3>
+            <p class="Untoldcoding42">
+              Small talks, happy laughs and little moments slowly become the
+              memories we never want to forget.
+            </p>
+          </div>
+
+          <div class="Untoldcoding37">
+            <div class="Untoldcoding38">✨</div>
+            <span class="Untoldcoding40">Favourite Smile</span>
+            <h3 class="Untoldcoding41">The One That Stays</h3>
+            <p class="Untoldcoding42">
+              Some smiles are so special that one look at them can make the
+              whole day feel brighter.
+            </p>
+          </div>
+
+          <div class="Untoldcoding37 Untoldcoding39">
+            <div class="Untoldcoding38">🎈</div>
+            <span class="Untoldcoding40">Happy Days</span>
+            <h3 class="Untoldcoding41">Moments Worth Keeping</h3>
+            <p class="Untoldcoding42">
+              The best days are not always big days. Sometimes they are just
+              happy moments spent with a favourite person.
+            </p>
+          </div>
+
+          <div class="Untoldcoding37">
+            <div class="Untoldcoding38">💖</div>
+            <span class="Untoldcoding40">A Special Bond</span>
+            <h3 class="Untoldcoding41">Always Cheering For You</h3>
+            <p class="Untoldcoding42">
+              Through every season of life, one wish always stays the same:
+              may you always keep smiling and shining.
+            </p>
+          </div>
+
+          <div class="Untoldcoding37 Untoldcoding39">
+            <div class="Untoldcoding38">🎂</div>
+            <span class="Untoldcoding40">Today</span>
+            <h3 class="Untoldcoding41">Your Birthday</h3>
+            <p class="Untoldcoding42">
+              Today is all about celebrating you, your smile, and every
+              beautiful dream waiting for you ahead.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="Untoldcoding26">
+          <span class="Untoldcoding27">Chapter 02 • Straight From My Heart</span>
+          <h2 class="Untoldcoding28">A Birthday Note Written Just For You</h2>
+          <p class="Untoldcoding29">
+            Tap the crimson wax seal to open your letter.
+          </p>
+        </div>
+
+        <div class="Untoldcoding43">
+          <div class="Untoldcoding44" id="Untoldcoding99" onclick="toggleLetter()">
+            <div class="Untoldcoding45"></div>
+            <div class="Untoldcoding46">
+              <span style="font-size: 1.35rem; line-height: 1">💌</span>
+              <strong
+                class="Untoldcoding5"
+                style="
+                  font-size: 1.05rem;
+                  color: var(--rose-deep);
+                  line-height: 1.15;
+                "
+                >For My Favourite Person</strong
+              >
+              <span
+                style="
+                  font-size: 0.74rem;
+                  color: var(--ink-muted);
+                  line-height: 1.15;
+                "
+                >Tap seal to open</span
+              >
+            </div>
+            <div class="Untoldcoding48"></div>
+            <div class="Untoldcoding49"></div>
+            <div class="Untoldcoding50">❤️</div>
+          </div>
+          <p class="Untoldcoding51" id="Untoldcoding100">
+            Tap the heart seal to open your birthday letter ✨
+          </p>
+
+          <article class="Untoldcoding52" id="Untoldcoding101">
+            <div class="Untoldcoding54">
+              <span>Written just for you • Happy Birthday ✨</span>
+              <div class="Untoldcoding55">
+                <button class="Untoldcoding56" onclick="revealAllParagraphs()">
+                  Show Full Note
+                </button>
+                <button class="Untoldcoding56" onclick="toggleLetter(false)">
+                  Fold Envelope
+                </button>
+              </div>
+            </div>
+
+            <h3 class="Untoldcoding57">
+              To , <span id="Untoldcoding102">My Shining Star</span>,
+            </h3>
+
+            <div id="Untoldcoding103">
+              <p class="Untoldcoding58">
+                Happy Birthday! I don't think I say this nearly enough, so I
+                made this little corner of the internet just to remind you how
+                genuinely special you are to me. You are my favourite person,
+                the one who effortlessly makes my entire day brighter.
+              </p>
+              <p class="Untoldcoding58">
+                Whenever I see your smile, my whole mood becomes happy without
+                any reason. You are truly one of those rare people whose
+                presence makes everything feel softer, sweeter and more
+                beautiful.
+              </p>
+              <p class="Untoldcoding58">
+                I always feel so lucky and special to have you in my life.
+                Even a small moment with you can make my whole day and leave
+                me smiling without even realizing it.
+              </p>
+              <p class="Untoldcoding58">
+                You are my shining star. Today is your birthday, and from the
+                bottom of my heart, I just pray and wish that you get
+                everything, every single dream, happiness, and success, that
+                you ever want in your life. And remember: I am always here
+                with you, in the most unconditional way.
+              </p>
+            </div>
+
+            <div class="Untoldcoding60">
+              Always cheering for you,<br />
+              <span
+                class="Untoldcoding6"
+                style="font-size: 1.7rem; color: var(--rose-deep)"
+                >Someone who adores you ✨</span
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="Untoldcoding26">
+          <span class="Untoldcoding27">Chapter 03 • Scratch Your Vouchers</span>
+          <h2 class="Untoldcoding28">Three Birthday Vouchers From My Side</h2>
+          <p class="Untoldcoding29">
+            Rub each voucher card with your finger or mouse to claim what's
+            underneath.
+          </p>
+        </div>
+
+        <div class="Untoldcoding61">
+
+          <div class="Untoldcoding62">
+            <div class="Untoldcoding63">Voucher #01 • Birthday Gift</div>
+            <div class="Untoldcoding64">
+              <div class="Untoldcoding65">🎁</div>
+              <h3 class="Untoldcoding66">Birthday Gift From My Side</h3>
+              <p class="Untoldcoding67">
+                A special birthday gift from my side—picked with care just to
+                put a big smile on your face!
+              </p>
+              <canvas
+                class="Untoldcoding68"
+                data-index="0"
+                data-color="#e89ab2"
+              ></canvas>
+            </div>
+            <div class="Untoldcoding70" id="Untoldcoding104">
+              Scratch voucher to claim ✨
+            </div>
+          </div>
+
+          <div class="Untoldcoding62">
+            <div class="Untoldcoding63">Voucher #02 • Coffee Hangout</div>
+            <div class="Untoldcoding64">
+              <div class="Untoldcoding65">☕</div>
+              <h3 class="Untoldcoding66">Coffee With Perfect Atmosphere</h3>
+              <p class="Untoldcoding67">
+                A calm, cozy coffee get-together in a place with a great
+                atmosphere—just good talks and easy vibes.
+              </p>
+              <canvas
+                class="Untoldcoding68"
+                data-index="1"
+                data-color="#d8b46c"
+              ></canvas>
+            </div>
+            <div class="Untoldcoding70" id="Untoldcoding105">
+              Scratch voucher to claim ✨
+            </div>
+          </div>
+
+          <div class="Untoldcoding62">
+            <div class="Untoldcoding63">Voucher #03 • Anytime Bond</div>
+            <div class="Untoldcoding64">
+              <div class="Untoldcoding65">🤍</div>
+              <h3 class="Untoldcoding66">Always Here For You — Anytime</h3>
+              <p class="Untoldcoding67">
+                Whether we talk or not—<em>bhul bhi jaoge toh bhi</em>—I am
+                always unconditionally here for you anytime.
+              </p>
+              <canvas
+                class="Untoldcoding68"
+                data-index="2"
+                data-color="#b59be8"
+              ></canvas>
+            </div>
+            <div class="Untoldcoding70" id="Untoldcoding106">
+              Scratch voucher to claim ✨
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="Untoldcoding26">
+          <span class="Untoldcoding27">Chapter 04 • Favourite Frames</span>
+          <h2 class="Untoldcoding28">Cute Moments Worth Smiling At</h2>
+          <p class="Untoldcoding29">Tap any Polaroid to view it up close ✨</p>
+        </div>
+
+        <div class="Untoldcoding72">
+          <button class="Untoldcoding73 Untoldcoding74" onclick="filterPhotos('all', this)">
+            All Memories (25)
+          </button>
+          <button class="Untoldcoding73" onclick="filterPhotos('aesthetic', this)">
+            Couple Moments 💖
+          </button>
+          <button class="Untoldcoding73" onclick="filterPhotos('snaps', this)">
+            Cute Moments 📸
+          </button>
+        </div>
+
+        <div class="Untoldcoding1" id="Untoldcoding107"></div>
+      </section>
+
+      <section>
+        <div class="Untoldcoding79">
+          <span
+            class="Untoldcoding27"
+            style="
+              background: rgba(230, 92, 130, 0.14);
+              color: var(--rose-deep);
+            "
+          >
+            Chapter 05 • Birthday Wishes For You
+          </span>
+          <h2 class="Untoldcoding28">
+            Little Birthday Wishes Floating Up For You
+          </h2>
+          <p class="Untoldcoding29" style="max-width: 580px; margin: 0 auto">
+            Tap below to float up a sweet birthday wish—each little lantern
+            carries a thank-you and a birthday prayer for you.
+          </p>
+
+          <div class="Untoldcoding80" id="Untoldcoding108">
+            <div class="Untoldcoding82">
+              <div class="Untoldcoding83" id="Untoldcoding109">
+                Wish Lantern #1 Ready ✨
+              </div>
+              <p class="Untoldcoding84" id="Untoldcoding110">
+                Tap "Float a Birthday Wish ✨" below to send your first wish up!
+              </p>
+            </div>
+          </div>
+
+          <div class="Untoldcoding85">
+            <button class="Untoldcoding86" onclick="releaseBirthdayWish()">
+              <span>Float a Birthday Wish</span> <span>🏮✨</span>
+            </button>
+            <button class="Untoldcoding87" onclick="resetLanterns()">
+              Start Over
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Crafted with endless smiles for
+      <strong id="Untoldcoding111">My Favourite Person</strong> • Happy Birthday ✨
+    </footer>
+
+    <div class="Untoldcoding88" id="Untoldcoding112" onclick="closeLightbox(event)">
+      <div class="Untoldcoding89">
+        <button class="Untoldcoding91" onclick="closeLightbox(event, true)">
+          ✕
+        </button>
+        <div class="Untoldcoding90" id="Untoldcoding113"></div>
+        <h3
+          class="Untoldcoding6"
+          id="Untoldcoding114"
+          style="font-size: 1.7rem; color: var(--ink-dark)"
+        ></h3>
+        <p
+          id="Untoldcoding115"
+          style="
+            font-size: 0.84rem;
+            color: var(--rose-deep);
+            margin-top: 0.25rem;
+          "
+        ></p>
+      </div>
+    </div>
+
+    <script>
+
+      const KEEPSAKE_CONFIG = {
+        herName: "My Favourite Person",
+        songTitle: "Qaabil-e-Tareef Hai Tu",
+        songSubtitle: "Apsaron Jaisi Ho Hubahu ",
+        youtubeVideoId: "",
+        startAtSeconds: 30,
+        localSongFile: "Kabile.mp3",
+      };
+
+      const PHOTO_MEMORIES = [
+        {
+          id: 1,
+          category: "aesthetic",
+          imageUrl: "photos/c:\Users\DEVIL\Downloads\WhatsApp Image 2026-12-30 at 10.21.24 PM.jpeg",
+          emoji: "💖",
+          caption: "Together Is Cuter",
+          sub: "Two happy hearts 💖",
+        },
+        {
+          id: 2,
+          category: "snaps",
+          imageUrl: "photos/c:\Users\DEVIL\Downloads\WhatsApp Image 2026-12-30 at 10.31.03 PM.jpeg",
+          emoji: "✨",
+          caption: "Birthday Girl",
+          sub: "Cake day queen 🎂",
+        },
+        {
+          id: 3,
+          category: "aesthetic",
+          imageUrl: "photos/c:\Users\DEVIL\Downloads\WhatsApp Image 2026-12-30 at 10.22.58 PM.jpeg",
+          emoji: "💖",
+          caption: "Fun",
+          sub: "Sweetest laugh 😄",
+        },
+        {
+          id: 4,
+          category: "snaps",
+          imageUrl: "photos/c:\Users\DEVIL\Downloads\WhatsApp Image 2026-12-30 at 10.24.06 PM.jpeg",
+          emoji: "✨",
+          caption: "Sweatheart",
+          sub: "Too cute 🎀",
+        },
+        {
+          id: 5,
+          category: "aesthetic",
+          imageUrl: "photos/c:\Users\DEVIL\Downloads\WhatsApp Image 2026-12-30 at 10.33.15 PM.jpeg",
+          emoji: "💖",
+          caption: "WE",
+          sub: "Birthday surprise 🎈",
+        },
+        {
+          id: 6,
+          category: "snaps",
+          imageUrl: "photos/c:\Users\DEVIL\Downloads\WhatsApp Image 2026-12-30 at 10.33.17 PM.jpeg",
+          emoji: "✨",
+          caption: "Sweet moments",
+          sub: "Pure happiness ✨",
+        },
+        {
+          id: 7,
+          category: "aesthetic",
+          imageUrl: "photos/c:\Users\DEVIL\Downloads\WhatsApp Image 2026-12-30 at 10.33.16 PM.jpeg",
+          emoji: "💖",
+          caption: "SMU",
+          sub: "Cupcake time 🧁",
+        },
+        {
+          id: 8,
+          category: "snaps",
+          imageUrl: "photos/c:\Users\DEVIL\Downloads\WhatsApp Image 2026-12-30 at 10.33.16 PM (1).jpeg",
+          emoji: "✨",
+          caption: "Wah kya scene hai",
+          sub: "Camera ready 📸",
+        },
+        {
+          id: 9,
+          category: "aesthetic",
+          imageUrl: "photos/c:\Users\DEVIL\Downloads\WhatsApp Image 2026-12-30 at 10.33.17 PM (1).jpeg",
+          emoji: "💖",
+          caption: "Gift Opening",
+          sub: "Surprise moment 🎁",
+        },
+      ];
+
+      const BIRTHDAY_WISHES = [
+        "Wish Lantern #1 Released ✨ — Thank you for making every day feel so special.",
+        "Wish Lantern #2 Released ✨ — May you get everything, every dream, smile, and happiness, you ever want in your life.",
+        "Wish Lantern #3 Released ✨ — Thank you for every smile and every little moment that makes life sweeter.",
+        "Wish Lantern #4 Released ✨ — May your year be full of love, success, good health and happy surprises.",
+        "Wish Lantern #5 Released ✨ — No matter what, I will be always here for you anytime.",
+        "Wish Lantern #6 Released ✨ — Happy Birthday, my shining star! Keep shining just like you do.",
+      ];
+
+      document.getElementById("Untoldcoding93").textContent =
+        KEEPSAKE_CONFIG.herName;
+      document.getElementById("Untoldcoding98").textContent = KEEPSAKE_CONFIG.herName;
+      document.getElementById("Untoldcoding102").textContent =
+        KEEPSAKE_CONFIG.herName;
+      document.getElementById("Untoldcoding111").textContent =
+        KEEPSAKE_CONFIG.herName;
+      document.getElementById("Untoldcoding95").textContent =
+        KEEPSAKE_CONFIG.songTitle;
+      document.getElementById("Untoldcoding96").textContent =
+        KEEPSAKE_CONFIG.songSubtitle;
+
+      const starCanvas = document.getElementById("Untoldcoding4");
+      const sCtx = starCanvas.getContext("2d");
+      let stars = [];
+
+      function resizeStarfield() {
+        starCanvas.width = window.innerWidth;
+        starCanvas.height = window.innerHeight;
+        stars = Array.from({ length: 50 }, () => ({
+          x: Math.random() * starCanvas.width,
+          y: Math.random() * starCanvas.height,
+          r: Math.random() * 2 + 0.6,
+          alpha: Math.random() * 0.55 + 0.2,
+          speed: Math.random() * 0.22 + 0.07,
+        }));
+      }
+
+      function animateStars() {
+        sCtx.clearRect(0, 0, starCanvas.width, starCanvas.height);
+        stars.forEach((st) => {
+          st.y -= st.speed;
+          if (st.y < 0) st.y = starCanvas.height;
+          sCtx.beginPath();
+          sCtx.arc(st.x, st.y, st.r, 0, Math.PI * 2);
+          sCtx.fillStyle = `rgba(230, 92, 130, ${st.alpha * 0.42})`;
+          sCtx.fill();
+        });
+        requestAnimationFrame(animateStars);
+      }
+      window.addEventListener("resize", resizeStarfield);
+      resizeStarfield();
+      animateStars();
+
+      const vinylDisc = document.getElementById("Untoldcoding94");
+      const playPauseBtn = document.getElementById("Untoldcoding97");
+      const songSubDisplay = document.getElementById("Untoldcoding96");
+      const localAudio = document.getElementById("Untoldcoding92");
+      let ytPlayer = null;
+      let ytReady = false;
+      let pendingPlay = false;
+      let isPlaying = false;
+      let audioCtx = null;
+      let melodyTimer = null;
+
+      if (KEEPSAKE_CONFIG.localSongFile) {
+        localAudio.src = KEEPSAKE_CONFIG.localSongFile;
+      } else {
+        const tag = document.createElement("script");
+        tag.src = "https://www.youtube.com/iframe_api";
+        document.head.appendChild(tag);
+      }
+
+      window.onYouTubeIframeAPIReady = function () {
+        ytPlayer = new YT.Player("Untoldcoding7", {
+          height: "220",
+          width: "220",
+          videoId: KEEPSAKE_CONFIG.youtubeVideoId,
+          playerVars: {
+            start: KEEPSAKE_CONFIG.startAtSeconds,
+            autoplay: 0,
+            controls: 0,
+            rel: 0,
+            playsinline: 1,
+            enablejsapi: 1,
+          },
+          events: {
+            onReady: () => {
+              ytReady = true;
+              if (pendingPlay) {
+                pendingPlay = false;
+                playYouTubeFromTrim();
+              }
+            },
+            onStateChange: (event) => {
+              if (event.data === YT.PlayerState.PLAYING) {
+                stopFallbackMelody();
+                isPlaying = true;
+                vinylDisc.classList.add("Untoldcoding19");
+                playPauseBtn.textContent = "❚❚";
+                songSubDisplay.textContent = "Playing from • Tap to pause";
+              } else if (
+                event.data === YT.PlayerState.PAUSED ||
+                event.data === YT.PlayerState.ENDED
+              ) {
+                isPlaying = false;
+                vinylDisc.classList.remove("Untoldcoding19");
+                playPauseBtn.textContent = "▶";
+                songSubDisplay.textContent = "Paused • Tap to play";
+              }
+            },
+            onError: () => {
+              startFallbackMelody();
+            },
+          },
+        });
+      };
+
+      function playYouTubeFromTrim() {
+        if (!ytReady || !ytPlayer) return;
+        ytPlayer.unMute();
+        ytPlayer.setVolume(100);
+        const curTime =
+          typeof ytPlayer.getCurrentTime === "function"
+            ? ytPlayer.getCurrentTime()
+            : 0;
+        if (curTime < KEEPSAKE_CONFIG.startAtSeconds - 0.5) {
+          ytPlayer.seekTo(KEEPSAKE_CONFIG.startAtSeconds, true);
+        }
+        ytPlayer.playVideo();
+      }
+
+      function startFallbackMelody() {
+        if (melodyTimer) return;
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === "suspended") audioCtx.resume();
+
+        const notes = [
+          329.63, 392.0, 440.0, 493.88, 523.25, 493.88, 440.0, 392.0,
+        ];
+        let step = 0;
+
+        function playNote() {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(
+            notes[step % notes.length],
+            audioCtx.currentTime,
+          );
+          gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(
+            0.05,
+            audioCtx.currentTime + 0.08,
+          );
+          gain.gain.exponentialRampToValueAtTime(
+            0.0008,
+            audioCtx.currentTime + 1.1,
+          );
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + 1.15);
+          step++;
+        }
+
+        playNote();
+        melodyTimer = setInterval(playNote, 680);
+      }
+
+      function stopFallbackMelody() {
+        if (melodyTimer) {
+          clearInterval(melodyTimer);
+          melodyTimer = null;
+        }
+      }
+
+      function toggleAudio(forcePlay = false) {
+        if (forcePlay && isPlaying) return;
+        const shouldPlay = forcePlay ? true : !isPlaying;
+
+        if (shouldPlay) {
+          isPlaying = true;
+          vinylDisc.classList.add("Untoldcoding19");
+          playPauseBtn.textContent = "❚❚";
+
+          if (KEEPSAKE_CONFIG.localSongFile) {
+            if (localAudio.currentTime < KEEPSAKE_CONFIG.startAtSeconds - 0.5) {
+              localAudio.currentTime = KEEPSAKE_CONFIG.startAtSeconds;
+            }
+            localAudio
+              .play()
+              .then(() => {
+                songSubDisplay.textContent = "Playing  • Tap to pause";
+              })
+              .catch(() => startFallbackMelody());
+          } else if (
+            ytReady &&
+            ytPlayer &&
+            typeof ytPlayer.playVideo === "function"
+          ) {
+            playYouTubeFromTrim();
+          } else {
+            pendingPlay = true;
+            startFallbackMelody();
+          }
+        } else {
+          isPlaying = false;
+          pendingPlay = false;
+          vinylDisc.classList.remove("Untoldcoding19");
+          playPauseBtn.textContent = "▶";
+          songSubDisplay.textContent = "Paused • Tap to play";
+          stopFallbackMelody();
+          localAudio.pause();
+          if (
+            ytReady &&
+            ytPlayer &&
+            typeof ytPlayer.pauseVideo === "function"
+          ) {
+            ytPlayer.pauseVideo();
+          }
+        }
+      }
+
+      function enterUniverse() {
+        document.getElementById("Untoldcoding8").classList.add("Untoldcoding9");
+        toggleAudio(true);
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("Untoldcoding25");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        {
+          threshold: 0.01,
+          rootMargin: "0px 0px -40px 0px",
+        },
+      );
+      document
+        .querySelectorAll("section")
+        .forEach((sec) => observer.observe(sec));
+
+      let letterOpen = false;
+      let paraTimers = [];
+
+      function toggleLetter(forceState) {
+        letterOpen = typeof forceState === "boolean" ? forceState : !letterOpen;
+        const env = document.getElementById("Untoldcoding99");
+        const card = document.getElementById("Untoldcoding101");
+        const hint = document.getElementById("Untoldcoding100");
+        const paras = document.querySelectorAll(".Untoldcoding58");
+
+        paraTimers.forEach((t) => clearTimeout(t));
+        paraTimers = [];
+
+        if (letterOpen) {
+          env.classList.add("Untoldcoding47");
+          hint.textContent = "Envelope opened ✨";
+          setTimeout(() => {
+            card.classList.add("Untoldcoding53");
+            paras.forEach((p, idx) => {
+              p.classList.remove("Untoldcoding59");
+              const t = setTimeout(
+                () => p.classList.add("Untoldcoding59"),
+                220 + idx * 420,
+              );
+              paraTimers.push(t);
+            });
+          }, 300);
+        } else {
+          env.classList.remove("Untoldcoding47");
+          card.classList.remove("Untoldcoding53");
+          hint.textContent =
+            "Tap the heart seal to open your birthday letter ✨";
+        }
+      }
+
+      function revealAllParagraphs() {
+        paraTimers.forEach((t) => clearTimeout(t));
+        document
+          .querySelectorAll(".Untoldcoding58")
+          .forEach((p) => p.classList.add("Untoldcoding59"));
+      }
+
+      function initScratchCards() {
+        document.querySelectorAll(".Untoldcoding68").forEach((canvas) => {
+          const ctx = canvas.getContext("2d");
+          const rect = canvas.parentElement.getBoundingClientRect();
+          canvas.width = rect.width || 300;
+          canvas.height = rect.height || 235;
+
+          const baseColor = canvas.dataset.color || "#e89ab2";
+          const grad = ctx.createLinearGradient(
+            0,
+            0,
+            canvas.width,
+            canvas.height,
+          );
+          grad.addColorStop(0, baseColor);
+          grad.addColorStop(0.5, "#f7dbe4");
+          grad.addColorStop(1, baseColor);
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+          ctx.fillStyle = "rgba(55, 40, 52, 0.82)";
+          ctx.font = "700 16px Quicksand, sans-serif";
+          ctx.textAlign = "center";
+          ctx.fillText(
+            "✨ Scratch Voucher ✨",
+            canvas.width / 2,
+            canvas.height / 2 - 4,
+          );
+          ctx.font = "600 12px Quicksand, sans-serif";
+          ctx.fillText(
+            "Rub with finger or mouse",
+            canvas.width / 2,
+            canvas.height / 2 + 18,
+          );
+
+          let scratching = false;
+          let revealed = false;
+
+          function scratchAt(clientX, clientY) {
+            if (revealed) return;
+            const bounds = canvas.getBoundingClientRect();
+            const x = clientX - bounds.left;
+            const y = clientY - bounds.top;
+            ctx.globalCompositeOperation = "destination-out";
+            ctx.beginPath();
+            ctx.arc(x, y, 24, 0, Math.PI * 2);
+            ctx.fill();
+            checkProgress();
+          }
+
+          function checkProgress() {
+            const imgData = ctx.getImageData(
+              0,
+              0,
+              canvas.width,
+              canvas.height,
+            ).data;
+            let transparent = 0;
+            for (let i = 3; i < imgData.length; i += 32) {
+              if (imgData[i] === 0) transparent++;
+            }
+            const ratio = transparent / (imgData.length / 32);
+            if (ratio > 0.42 && !revealed) {
+              revealed = true;
+              canvas.classList.add("Untoldcoding69");
+              const idx = canvas.dataset.index;
+              const statusEl = document.getElementById(["Untoldcoding104", "Untoldcoding105", "Untoldcoding106"][idx]);
+              statusEl.textContent = "Voucher Claimed With Love ❤️";
+              statusEl.classList.add("Untoldcoding71");
+            }
+          }
+
+          canvas.addEventListener("mousedown", (e) => {
+            scratching = true;
+            scratchAt(e.clientX, e.clientY);
+          });
+          window.addEventListener("mouseup", () => (scratching = false));
+          canvas.addEventListener("mousemove", (e) => {
+            if (scratching) scratchAt(e.clientX, e.clientY);
+          });
+
+          canvas.addEventListener(
+            "touchstart",
+            (e) => {
+              scratching = true;
+              const t = e.touches[0];
+              scratchAt(t.clientX, t.clientY);
+            },
+            { passive: true },
+          );
+          canvas.addEventListener(
+            "touchmove",
+            (e) => {
+              if (!scratching) return;
+              const t = e.touches[0];
+              scratchAt(t.clientX, t.clientY);
+            },
+            { passive: true },
+          );
+          canvas.addEventListener("touchend", () => (scratching = false));
+        });
+      }
+      window.addEventListener("load", initScratchCards);
+
+      const tilts = ["-2deg", "1.6deg", "-1.4deg", "2.1deg", "-1.8deg"];
+
+      function renderGallery(filter = "all") {
+        const grid = document.getElementById("Untoldcoding107");
+        grid.innerHTML = "";
+        const items =
+          filter === "all"
+            ? PHOTO_MEMORIES
+            : PHOTO_MEMORIES.filter((m) => m.category === filter);
+
+        items.forEach((item, i) => {
+          const card = document.createElement("div");
+          card.className = "Untoldcoding2";
+          card.style.setProperty("--tilt", tilts[i % tilts.length]);
+          card.onclick = () => openLightbox(item);
+
+          const mediaHtml = item.imageUrl
+            ? `<img src="${item.imageUrl}" alt="${item.caption}" loading="lazy" />`
+            : `<div class="Untoldcoding77">
+               <span>${item.emoji}</span>
+               <small>Photo Slot #${item.id}</small>
+             </div>`;
+
+          card.innerHTML = `
+          <div class="Untoldcoding75"></div>
+          <div class="Untoldcoding76">${mediaHtml}</div>
+          <div class="Untoldcoding3">${item.caption}</div>
+          <div class="Untoldcoding78">${item.sub}</div>
+        `;
+          grid.appendChild(card);
+        });
+      }
+
+      function filterPhotos(cat, btn) {
+        document
+          .querySelectorAll(".Untoldcoding73")
+          .forEach((b) => b.classList.remove("Untoldcoding74"));
+        btn.classList.add("Untoldcoding74");
+        renderGallery(cat);
+      }
+
+      function openLightbox(item) {
+        const wrap = document.getElementById("Untoldcoding113");
+        wrap.innerHTML = item.imageUrl
+          ? `<img src="${item.imageUrl}" alt="${item.caption}" />`
+          : `<div class="Untoldcoding77"><span style="font-size:3.5rem;">${item.emoji}</span><small>Photo Slot #${item.id} — Ready for your photo</small></div>`;
+        document.getElementById("Untoldcoding114").textContent = item.caption;
+        document.getElementById("Untoldcoding115").textContent = item.sub;
+        document.getElementById("Untoldcoding112").classList.add("Untoldcoding47");
+      }
+
+      function closeLightbox(e, force = false) {
+        if (force || e.target.id === "Untoldcoding112") {
+          document.getElementById("Untoldcoding112").classList.remove("Untoldcoding47");
+        }
+      }
+
+      renderGallery();
+
+      let wishIndex = 0;
+
+      function releaseBirthdayWish() {
+        const sky = document.getElementById("Untoldcoding108");
+        const counter = document.getElementById("Untoldcoding109");
+        const message = document.getElementById("Untoldcoding110");
+        const currentWish = BIRTHDAY_WISHES[wishIndex % BIRTHDAY_WISHES.length];
+        wishIndex++;
+
+        counter.textContent = `Wish Lantern #${wishIndex} Floating Up ✨`;
+        message.textContent = currentWish;
+
+        const lantern = document.createElement("div");
+        lantern.className = "Untoldcoding81";
+        lantern.style.left = `${12 + Math.random() * 72}%`;
+        lantern.textContent = `#${wishIndex}`;
+        sky.appendChild(lantern);
+
+        setTimeout(() => lantern.remove(), 7300);
+      }
+
+      function resetLanterns() {
+        document
+          .querySelectorAll(".Untoldcoding81")
+          .forEach((lantern) => lantern.remove());
+        wishIndex = 0;
+        document.getElementById("Untoldcoding109").textContent =
+          "Wish Lantern #1 Ready ✨";
+        document.getElementById("Untoldcoding110").textContent =
+          'Tap "Float a Birthday Wish ✨" below to send your first wish up!';
+      }
+    </script>
+  </body>
+</html>
